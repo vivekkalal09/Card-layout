@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+:root {
+    --primary-color: gray;
+    --secondary-color: white;
+    --card-w: 300px;
+    --card-h: 550px;
+    --border-r: 7px;
+
+}
+
+.image {
+    padding: 5px;
+}
+
+.image img {
+    border-radius: 7px;
+}
+
+body {
+    padding: 20px;
+    background-color: var(--primary-color);
+}
+
+.card {
+    background-color: var(--secondary-color);
+    width: var(--card-w);
+    /* height: var(--card-h); */
+    border-radius: var(--border-r);
+    padding: 0 0 34px 0;
+}
+
+.content {
+    padding: 7px 13px;
+}
+
+.content p {
+    font-size: 13px;
+    color: gray;
+}
+
+.capsules {
+    padding: 0 34px 0 14px;
+}
+
+.capsules span {
+    border: 1px solid gray;
+    padding: 0px 6px;
+    border-radius: 7px;
+    font-size: 12px;
+}
+
+.button {
+    text-align: center;
+}
+
+.button button {
+    padding: 7px 10px;
+    border-radius: 19px;
+    background-color: rgb(157 230 255);
+    color: #4545e1;
+    font-size: 15px;
+    border: none;
+    margin: 9px;
+}
+
+.container {
+    display: flex;
+}
+
+.container .card {
+    margin: 20px;
+}
